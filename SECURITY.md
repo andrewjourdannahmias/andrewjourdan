@@ -102,6 +102,8 @@ Last reviewed: October 18, 2026.
 
 ## Workflow safeguards
 
+CodeQL scans GitHub Actions, JavaScript/TypeScript (including inline scripts in HTML), and Python on pull requests, pushes to `main`, and a weekly schedule. The analysis job has permission to upload security results. When updating CodeQL, allow the new full commit SHA for both `github/codeql-action/init` and `github/codeql-action/analyze` in Actions settings before changing the workflow.
+
 Repository workflows use reviewed action releases pinned to full commit SHAs,
 read-only repository permissions for checks, and explicit job timeouts. Checkout
 does not persist credentials. Dependabot proposes weekly action updates; review
