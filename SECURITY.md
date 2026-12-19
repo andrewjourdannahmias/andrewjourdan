@@ -24,11 +24,11 @@ Security fixes will generally be applied to the current production version.
 
 If private vulnerability reporting is enabled for this repository, submit your report through GitHub's private reporting workflow:
 
-https://github.com/andrewjourdan/andrewjourdan/security/advisories/new
+https://github.com/andrewjourdannahmias/andrewjourdan/security/advisories/new
 
 This channel is preferred because it allows vulnerability details to be shared privately with the repository maintainer. If GitHub does not offer a private reporting option, do not post exploit details, credentials, personal information, or other sensitive information in a public issue. Instead, use a verified private contact method published by the repository owner.
 
-- Repository: https://github.com/andrewjourdan/andrewjourdan
+- Repository: https://github.com/andrewjourdannahmias/andrewjourdan
 - Website: https://andrewjourdan.com/
 
 ### Information to include

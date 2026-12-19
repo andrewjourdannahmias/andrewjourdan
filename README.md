@@ -93,17 +93,17 @@ All or Nothing.
 
 | Domain | Repository |
 | --- | --- |
-| [agencyremediation.com](https://agencyremediation.com/) | [agencyremediation](https://github.com/andrewjourdan/agencyremediation) |
-| [andrewjourdan.com](https://andrewjourdan.com/) | [andrewjourdan](https://github.com/andrewjourdan/andrewjourdan) |
-| [cleopatrasball.com](https://cleopatrasball.com/) | [cleopatrasball-com](https://github.com/andrewjourdan/cleopatrasball-com) |
-| [cleopatrasball.org](https://cleopatrasball.org/) | [cleopatrasball-org](https://github.com/andrewjourdan/cleopatrasball-org) |
-| [doctorunknown.com](https://doctorunknown.com/) | [doctorunknown](https://github.com/andrewjourdan/doctorunknown) |
-| [gyttjaenterprises.com](https://gyttjaenterprises.com/) | [gyttjaenterprises](https://github.com/andrewjourdan/gyttjaenterprises) |
-| [kayakcartel.com](https://kayakcartel.com/) | [kayakcartel](https://github.com/andrewjourdan/kayakcartel) |
-| [muckorganics.com](https://muckorganics.com/) | [muckorganics](https://github.com/andrewjourdan/muckorganics) |
-| [ntisales.com](https://ntisales.com/) | [ntisales](https://github.com/andrewjourdan/ntisales) |
-| [superintelligencenda.com](https://superintelligencenda.com/) | [superintelligencenda](https://github.com/andrewjourdan/superintelligencenda) |
-| [vatigen.com](https://vatigen.com/) | [vatigen](https://github.com/andrewjourdan/vatigen) |
+| [agencyremediation.com](https://agencyremediation.com/) | [agencyremediation](https://github.com/andrewjourdannahmias/agencyremediation) |
+| [andrewjourdan.com](https://andrewjourdan.com/) | [andrewjourdan](https://github.com/andrewjourdannahmias/andrewjourdan) |
+| [cleopatrasball.com](https://cleopatrasball.com/) | [cleopatrasball-com](https://github.com/andrewjourdannahmias/cleopatrasball-com) |
+| [cleopatrasball.org](https://cleopatrasball.org/) | [cleopatrasball-org](https://github.com/andrewjourdannahmias/cleopatrasball-org) |
+| [doctorunknown.com](https://doctorunknown.com/) | [doctorunknown](https://github.com/andrewjourdannahmias/doctorunknown) |
+| [gyttjaenterprises.com](https://gyttjaenterprises.com/) | [gyttjaenterprises](https://github.com/andrewjourdannahmias/gyttjaenterprises) |
+| [kayakcartel.com](https://kayakcartel.com/) | [kayakcartel](https://github.com/andrewjourdannahmias/kayakcartel) |
+| [muckorganics.com](https://muckorganics.com/) | [muckorganics](https://github.com/andrewjourdannahmias/muckorganics) |
+| [ntisales.com](https://ntisales.com/) | [ntisales](https://github.com/andrewjourdannahmias/ntisales) |
+| [superintelligencenda.com](https://superintelligencenda.com/) | [superintelligencenda](https://github.com/andrewjourdannahmias/superintelligencenda) |
+| [vatigen.com](https://vatigen.com/) | [vatigen](https://github.com/andrewjourdannahmias/vatigen) |
 
 ## What the owner needs to know
 
@@ -117,5 +117,5 @@ The preview and validation commands are for whoever makes website changes.
 ---
 
 This repository also contains my website. See the
-[website maintenance guide](https://github.com/andrewjourdan/andrewjourdan/blob/main/MAINTENANCE.md)
+[website maintenance guide](https://github.com/andrewjourdannahmias/andrewjourdan/blob/main/MAINTENANCE.md)
 for setup, validation, and publishing details.
