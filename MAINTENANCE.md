@@ -15,7 +15,7 @@
 
 ## Hosting and contact
 
-GitHub Pages publishes the root of `main` at https://andrewjourdan.com/.
+GitHub Pages deploys the root of `main`, but visitors to https://andrewjourdan.com/ are served through Cloudflare from a separate copy of this repository. Update that copy after merging.
 HTTPS is enforced in Pages settings. No dependency installation or build step is
 required. Keep the root `CNAME` as the single publishing-domain file; the automated
 checks reject an additional `docs/CNAME`.
