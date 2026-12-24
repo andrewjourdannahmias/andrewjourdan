@@ -4,7 +4,8 @@
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Single-page website with embedded styles and JavaScript. Google Fonts are loaded externally. |
+| `index.html` | Single-page website with embedded styles and JavaScript. |
+| `fonts/` | Self-hosted DM Sans and Outfit (`fonts.css`, `.woff2` files, `licenses/`). No requests go to Google. |
 | `CNAME` | GitHub Pages custom domain: `andrewjourdan.com`. |
 | `robots.txt` | Crawler instructions and sitemap reference. |
 | `sitemap.xml` | Published sitemap containing the homepage. |
@@ -31,8 +32,8 @@ From the repository root, run:
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000/. Stop the preview with Ctrl+C. Loading the external
-Google Fonts requires an internet connection.
+Open http://localhost:8000/. Stop the preview with Ctrl+C. Fonts are served from
+`fonts/`, so the preview works offline.
 
 ## Validation and publishing
 
