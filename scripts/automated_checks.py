@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Dependency-free checks for the site's core HTML and SEO files."""
 import json
+import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -73,6 +74,24 @@ def check_html():
         try: json.loads(block)
         except json.JSONDecodeError as exc: fail(f"JSON-LD block {i} is invalid: {exc}")
 
+def check_fonts():
+    """Fonts are self-hosted so visitors' IP addresses are not sent to Google Fonts."""
+    source = (ROOT / "index.html").read_text(encoding="utf-8")
+    if "fonts.googleapis.com" in source or "fonts.gstatic.com" in source:
+        fail("index.html must load fonts from fonts/, not Google Fonts")
+    if 'href="fonts/fonts.css"' not in source:
+        fail("index.html is missing the self-hosted fonts stylesheet")
+    font_css = ROOT / "fonts" / "fonts.css"
+    if not font_css.is_file():
+        fail("fonts/fonts.css is missing"); return
+    files = re.findall(r"url\('([^']+)'\)", font_css.read_text(encoding="utf-8"))
+    if not files: fail("fonts/fonts.css has no font files")
+    for name in files:
+        if not (font_css.parent / name).is_file(): fail(f"fonts/fonts.css points to missing {name}")
+    workflow = (ROOT / ".github/workflows/publish-pages.yml").read_text(encoding="utf-8")
+    if not re.search(r"^\s*cp -r --parents fonts _site/$", workflow, re.M):
+        fail("publish-pages.yml must publish the fonts folder")
+
 def check_sitemap():
     path = ROOT / "sitemap.xml"
     if not path.is_file(): fail("sitemap.xml is missing"); return
@@ -98,8 +117,8 @@ if __name__ == "__main__":
         fail("CNAME must match the canonical domain andrewjourdan.com")
     if (ROOT / "docs/CNAME").exists():
         fail("Remove the unused docs/CNAME; Pages publishes from the repository root")
-    check_html(); check_sitemap(); check_robots()
+    check_html(); check_fonts(); check_sitemap(); check_robots()
     if errors:
         print(f"\\n{len(errors)} check(s) failed.")
         sys.exit(1)
-    print("PASS: HTML SEO metadata, share image, JSON-LD syntax, sitemap XML, and robots.txt sitemap reference.")
+    print("PASS: HTML SEO metadata, share image, self-hosted fonts, JSON-LD syntax, sitemap XML, and robots.txt sitemap reference.")

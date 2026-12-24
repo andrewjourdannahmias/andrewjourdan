@@ -63,7 +63,7 @@ Third-party sharing is no longer approved. Please refer to the terms on [superin
 
 The following are not owned by the Owner and are used under their own terms:
 
-- **Fonts:** DM Sans and Outfit are loaded from Google Fonts and licensed under the SIL Open Font License 1.1.
+- **Fonts:** DM Sans and Outfit are self-hosted in `fonts/` (no requests to Google) and licensed under the SIL Open Font License 1.1; license texts are in `fonts/licenses/`.
 - **Platforms:** LinkedIn and Instagram are trademarks of their respective owners and are named only to link to the Owner's profiles.
 - **Brands, retailers and channels:** Any company, brand, product, retailer or distributor name referred to on the website, directly or by category, is a trademark or trade name of its respective owner. It is used only to describe the Owner's experience and the markets the Owner serves.
 
