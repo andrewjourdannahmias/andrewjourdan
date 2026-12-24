@@ -101,7 +101,6 @@ All or Nothing.
 | [gyttjaenterprises.com](https://gyttjaenterprises.com/) | [gyttjaenterprises](https://github.com/andrewjourdannahmias/gyttjaenterprises) |
 | [kayakcartel.com](https://kayakcartel.com/) | [kayakcartel](https://github.com/andrewjourdannahmias/kayakcartel) |
 | [muckorganics.com](https://muckorganics.com/) | [muckorganics](https://github.com/andrewjourdannahmias/muckorganics) |
-| [ntisales.com](https://ntisales.com/) | [ntisales](https://github.com/andrewjourdannahmias/ntisales) |
 | [superintelligencenda.com](https://superintelligencenda.com/) | [superintelligencenda](https://github.com/andrewjourdannahmias/superintelligencenda) |
 | [vatigen.com](https://vatigen.com/) | [vatigen](https://github.com/andrewjourdannahmias/vatigen) |
 
