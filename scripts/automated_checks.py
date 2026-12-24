@@ -5,9 +5,11 @@ import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
+GOOGLE_FONT_HOSTS = {"fonts.googleapis.com", "fonts.gstatic.com"}
 BASE = "https://andrewjourdan.com"
 errors = []
 
@@ -77,7 +79,9 @@ def check_html():
 def check_fonts():
     """Fonts are self-hosted so visitors' IP addresses are not sent to Google Fonts."""
     source = (ROOT / "index.html").read_text(encoding="utf-8")
-    if "fonts.googleapis.com" in source or "fonts.gstatic.com" in source:
+    # Compare exact hostnames of every absolute URL in the page (never by substring).
+    hosts = {urlsplit(url).hostname for url in re.findall(r"""https?://[^\s"'<>()]+""", source)}
+    if hosts & GOOGLE_FONT_HOSTS:
         fail("index.html must load fonts from fonts/, not Google Fonts")
     if 'href="fonts/fonts.css"' not in source:
         fail("index.html is missing the self-hosted fonts stylesheet")
