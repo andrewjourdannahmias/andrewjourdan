@@ -41,21 +41,21 @@ Visitors reach the site through Cloudflare, which serves a separate copy of this
 
 The domain **andrewjourdan.com** is registered to and held by the Owner.
 
-Except for the third-party material listed below, the following are the property of the Owner:
+The Owner reserves any rights held in the branding and original work listed below. Copyright covers protectable expression. Names and short phrases are listed only as brand identifiers.
 
 - the professional name **Andrew Jourdan** as used to identify the Owner's services, and the phrases **AJ Style and Tech.** and **Brand Champion**;
-- the website's design, layout, text, code, color scheme and organization;
+- the original site text, code and creative arrangement of visual elements;
 - the scripts and workflow files in this repository.
 
 ### Trademarks
 
-Andrew Jourdan™ and AJ Style and Tech.™ are unregistered marks claimed by the Owner for sales and marketing representation services. Neither has been registered with the United States Patent and Trademark Office or any other trademark office.
+Andrew Jourdan™ and AJ Style and Tech.™ are unregistered marks claimed by the Owner for sales and marketing representation services. No trademark registration is asserted.
 
 ### Copyright
 
 © 2026 Andrew Nahmias (Andrew Jourdan). All rights reserved.
 
-This repository is public. Public visibility is not a license. Apart from the limited rights that GitHub's Terms of Service give other GitHub users to view and fork public repositories within GitHub, no license is granted to copy, modify, distribute, publicly display or create derivative works from any part of this website or repository, in whole or in part, without the Owner's prior written permission. Requests for permission may be sent to andrew@andrewjourdan.com.
+The [rights notice](LICENSE) permits ordinary website use and preserves rights under applicable law, GitHub’s terms, third-party licenses and existing agreements. For other uses of protected material, obtain written permission. Requests for permission may be sent to andrew@andrewjourdan.com.
 
 ### Third-party material
 
@@ -118,3 +118,7 @@ The preview and validation commands are for whoever makes website changes.
 This repository also contains my website. See the
 [website maintenance guide](https://github.com/andrewjourdannahmias/andrewjourdan/blob/main/MAINTENANCE.md)
 for setup, validation, and publishing details.
+
+## Protecting unpublished work
+
+Keep unpublished plans, pricing, partner negotiations and other confidential details out of website files, commit history, issues and pull requests. Use access-controlled storage and agree on confidentiality terms before sharing sensitive details. A copyright notice does not make public information confidential.
