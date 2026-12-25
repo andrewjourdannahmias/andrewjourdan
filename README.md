@@ -9,7 +9,7 @@
 **X:** [@andrewjnahmias](https://x.com/andrewjnahmias)
 **Threads:** [@andrewjourdan](https://threads.com/andrewjourdan)
 
-Andrew Jourdan drives growth for the world's top technology brands. Andrew Jourdan is an independent sales and marketing representative specializing in consumer electronics, memory, storage, and imaging technology across national retail channels.
+Andrew Jourdan drives growth for the world's top technology brands. Andrew Jourdan is an independent sales and marketing brand specializing in consumer electronics, memory, storage, and imaging technology across national retail channels.
 
 ## Files
 
@@ -35,7 +35,7 @@ Visitors reach the site through Cloudflare, which serves a separate copy of this
 
 ### Identity
 
-**Andrew Jourdan** is the professional name of **Andrew Nahmias** (the "Owner"). This website is the professional site of the Owner as an independent sales and marketing representative.
+**Andrew Jourdan** is a brand owned by **Andrew Jourdan Nahmias** (the "Owner"). This website is the professional site of the Owner as an independent sales and marketing representative.
 
 ### Ownership
 
@@ -43,7 +43,7 @@ The domain **andrewjourdan.com** is registered to and held by the Owner.
 
 The Owner reserves any rights held in the branding and original work listed below. Copyright covers protectable expression. Names and short phrases are listed only as brand identifiers.
 
-- the professional name **Andrew Jourdan** as used to identify the Owner's services, and the phrases **AJ Style and Tech.** and **Brand Champion**;
+- the brand name **Andrew Jourdan** as used to identify the Owner's services, and the phrases **AJ Style and Tech.** and **Brand Champion**;
 - the original site text, code and creative arrangement of visual elements;
 - the scripts and workflow files in this repository.
 
@@ -53,7 +53,7 @@ Andrew Jourdan™ and AJ Style and Tech.™ are unregistered marks claimed by th
 
 ### Copyright
 
-© 2026 Andrew Nahmias (Andrew Jourdan). All rights reserved.
+© 2026 Andrew Jourdan Nahmias. All rights reserved.
 
 The [rights notice](LICENSE) permits ordinary website use and preserves rights under applicable law, GitHub’s terms, third-party licenses and existing agreements. For other uses of protected material, obtain written permission. Requests for permission may be sent to andrew@andrewjourdan.com.
 
@@ -74,7 +74,7 @@ References to brands, retailers, channels or past results describe the Owner's p
 ### No warranty
 
 This website and repository are provided "as is," without warranties of any kind. Nothing on the website is an offer, guarantee of results or contract.
-# Andrew Nahmias
+# Andrew Jourdan Nahmias
 
 **Brand Champion · AJ Style and Tech.**
 
@@ -84,7 +84,7 @@ All or Nothing.
 
 - [Website — andrewjourdan.com](https://andrewjourdan.com/)
 - [Email — andrew@andrewjourdan.com](mailto:andrew@andrewjourdan.com)
-- [LinkedIn — Andrew Nahmias](https://www.linkedin.com/in/andrewnahmias/)
+- [LinkedIn — Andrew Jourdan Nahmias](https://www.linkedin.com/in/andrewnahmias/)
 - [Instagram — @andrewjourdan](https://www.instagram.com/andrewjourdan/)
 - [X — @andrewjnahmias](https://x.com/andrewjnahmias)
 - [Threads — @andrewjourdan](https://threads.com/andrewjourdan)
