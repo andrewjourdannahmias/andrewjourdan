@@ -2,7 +2,7 @@
 
 ## About This Project
 
-This repository contains the website and related configuration for Andrew Jourdan, an independent sales and marketing representative working with consumer technology brands.
+This repository contains the website and related configuration for Andrew Jourdan, an independent sales and marketing brand owned by Andrew Jourdan Nahmias.
 
 Security reports concerning this repository, its website, or its deployment configuration are welcome.
 
